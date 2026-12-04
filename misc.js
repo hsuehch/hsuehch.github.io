@@ -1,8 +1,13 @@
 document.write('\
 <li>\
+    蘇奇威、<b>薛筑軒</b>、簡暐哲\
+    "基於強弱人工智慧決策差異驅動之適應式五子棋教學系統",\
+    第31屆人工智慧技術與應用國際研討會（TAAI 2026），2026年11月20-21日\
+</li>\
+<li>\
     Michael Hartisch, <b>Chu-Hsuan Hsueh</b> and Jaap van den Herik,\
     "<a href="https://journals.sagepub.com/doi/10.1177/13896911261418043" target="_blank" rel="noopener noreferrer">Advances in Computer Games (ACG 2025) Conference Report</a>",\
-    ICGA Journal, vol. pre-press, 2026\
+    ICGA Journal, vol. 47, no. 4, pp.189-192, 2026\
 </li>\
 <li>\
     Michael Hartisch, <b>Chu-Hsuan Hsueh</b> and Jonathan Schaeffer,\
